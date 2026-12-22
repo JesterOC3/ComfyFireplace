@@ -10,6 +10,18 @@ A free Android app for making **images, videos, 3D models and speech** on your o
 | `ServerLauncher.exe` | PC | Sets everything up the first time, then starts the server |
 | `JessieGate.exe` | PC, same folder | The password gate between your phone and ComfyUI |
 
+<p align="center">
+  <img src="screenshots/images.png" width="31%" alt="Images: a sleeping red dragon by a fireplace, and an edit of it wearing a wizard hat">
+  <img src="screenshots/sidebar.png" width="31%" alt="The sidebar: choose what to generate, and which items to list">
+  <img src="screenshots/video.png" width="31%" alt="Setting up a video with a start picture, a reference picture and a spoken line">
+</p>
+<p align="center">
+  <img src="screenshots/threed.png" width="31%" alt="3D: front, left, back and right pictures of a treasure chest">
+  <img src="screenshots/model.png" width="31%" alt="The finished 3D treasure chest, which can be turned any way">
+  <img src="screenshots/speech.png" width="31%" alt="Text-to-Speech: two lines spoken by a saved character, with a player">
+</p>
+<p align="center"><sub>Everything shown was made with the app. Captured in its PC test version, which has the same screens as the phone.</sub></p>
+
 ## What it does
 
 | | Made with | Highlights |
@@ -56,7 +68,7 @@ Use [Tailscale](https://tailscale.com/download), which is free for personal use.
 
 ## Good to know
 
-- Jobs run one at a time. On the test PC: an image takes about 25 seconds, a 5-second video 3 to 4 minutes, a 3D model 2 to 10 minutes, and 10 seconds of speech about 30 seconds.
+- Jobs run one at a time. On the test PC: an image takes about 25 seconds, a 5-second video 3 to 4 minutes, a 3D model 2 to 15 minutes, and 10 seconds of speech about 30 seconds.
 - Close games and heavy programs before making videos. They use nearly all the graphics memory and most of 32 GB of RAM.
 - The app keeps the newest 300 items on the phone. Everything also stays on the PC: pictures, videos and models in `ComfyUI/output/ComfyJessie`, speech in the `speech` folder next to JessieGate.
 - The password is stored on the PC only as a SHA-1 hash. That's quick to guess from if someone copies the file, so use a password you don't use anywhere else.
