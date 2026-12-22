@@ -1,0 +1,16 @@
+Comfy Fireplace
+Copyright (c) 2026 JesterOC3. All rights reserved.
+
+You may download and use Comfy Fireplace (the app, ServerLauncher and JessieGate) free of charge.
+You may share it unchanged, for free, with this file and THIRD_PARTY.txt, or by linking to its page.
+You may not sell it, or pass off changed versions as the original.
+
+What you make with it is yours as far as this program is concerned. The AI models you use with it are not part of it and
+have their own licences, which may limit what you can do with the results.
+
+Two small helper scripts that it places in or runs with ComfyUI, comfy_fireplace.py and cj_media.py, are licensed under
+the GNU General Public License version 3 instead: https://www.gnu.org/licenses/gpl-3.0.txt
+Parts made by others keep their own licences, see THIRD_PARTY.txt.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED. IN NO EVENT SHALL THE AUTHOR BE LIABLE
+FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY ARISING FROM THE SOFTWARE OR ITS USE, TO THE EXTENT THE LAW ALLOWS.
